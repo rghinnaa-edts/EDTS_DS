@@ -13,6 +13,24 @@
 | **Gradient Background and With Badge** |![Button With Gradient Background And Badge](https://res.cloudinary.com/dacnnk5j4/image/upload/w_100,c_scale,q_auto,f_auto/v1781077897/button_icon_gradient_badge_ky0axx.gif)| | | |
 | **Icon Only** |![Icon Only Button](https://res.cloudinary.com/dacnnk5j4/image/upload/w_100,c_scale,q_auto,f_auto/v1781077895/button_icon_only_hvdepa.gif)| | | |
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/ButtonIcon'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout (Storyboard / XIB)

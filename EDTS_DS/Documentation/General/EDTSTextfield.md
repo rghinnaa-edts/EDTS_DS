@@ -24,10 +24,23 @@ The `EDTSTextField` component is a fully customizable UIKit text field with buil
 | `Error`           | ![Error Preview](https://res.cloudinary.com/dr6cm6n5f/image/upload/c_scale,h_80/v1779177095/Screenshot_2026-05-19_at_14.51.30_sayl05.png) |
 | `Disabled`        | ![Disabled Preview](https://res.cloudinary.com/dr6cm6n5f/image/upload/c_scale,h_80/v1779177130/Screenshot_2026-05-19_at_14.52.06_bsa40r.png) |
 
+---
+
 ## Installation
-Add the following files into your project:
-- `EDTSTextField.swift`
-- `EDTSTextField.xib`
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Textfield'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
 
 ## Usage
 Initialize and configure the component programmatically.

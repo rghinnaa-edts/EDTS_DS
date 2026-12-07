@@ -24,8 +24,17 @@ The `EDTSTooltip` component is a lightweight, self-positioning tooltip/callout v
 
 ## Installation
 
-Add to your project:
-- `EDTSTooltip.swift`
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Tooltip'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

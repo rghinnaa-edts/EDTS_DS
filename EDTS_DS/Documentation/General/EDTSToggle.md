@@ -28,9 +28,17 @@ The `EDTSToggle` component is a lightweight, animated on/off switch built for UI
 
 ## Installation
 
-Add to your project:
-- `EDTSToggle.swift`
-- `EDTSToggle.xib`
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Toggle'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

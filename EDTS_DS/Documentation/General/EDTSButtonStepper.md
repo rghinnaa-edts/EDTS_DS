@@ -64,13 +64,22 @@ All parameters are `@IBInspectable`, so they can be set from Interface Builder o
 ---
 
 ## Installation
-To use the `EDTSButtonStepper` component, please follow these steps.
 
-For now, it's available only when you add the Swift class file and the XIB into your project. They are placed at `EDTS_DS/Views/Components/General/ButtonStepper`. Add `EDTSButtonStepper.swift` and `EDTSButtonStepper.xib` into your project.
+Add to your `Podfile`:
 
-The component loads the XIB named `EDTSButtonStepper` from the bundle of the class, and the plus/minus icons (`ic_plus`, `ic_minus`) from the `EDTS_DS` bundle, so make sure both are available.
+```ruby
+pod 'EDTS_DS/ButtonStepper'
+```
 
-### Usage
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
+## Usage
 1. If you're using a view in storyboard, set its class to `EDTSButtonStepper`.
 2. Add the `IBOutlet` of type `EDTSButtonStepper`.
 ```swift

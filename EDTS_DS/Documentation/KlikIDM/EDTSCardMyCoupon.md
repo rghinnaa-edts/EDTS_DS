@@ -10,6 +10,24 @@
 | **Liquid Glass Effect iOS 26** |![Card with iOS 26+ glass container effect or custom glass background](https://res.cloudinary.com/dacnnk5j4/image/upload/w_500,c_scale,q_auto,f_auto/v1768880622/liquid_glass_effect_nlcqlt.gif)|
 | **Liquid Glass Effect below iOS 26** |![Card with below iOS 26 glass container effect or custom glass background](https://res.cloudinary.com/dacnnk5j4/image/upload/w_500,c_scale,q_auto,f_auto/v1770104549/liquid_glass_effect_below26_xtbx1h.gif)|
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Klik/MyCoupon'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout

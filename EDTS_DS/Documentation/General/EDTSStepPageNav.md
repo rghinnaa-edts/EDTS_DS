@@ -20,16 +20,17 @@ The `EDTSStepPageNav` component is a 3-step progress indicator built for UIKit. 
 
 ## Installation
 
-Add to your project:
-- `EDTSStepPageNav.swift`
-- `EDTSStepPageNav.xib`
+Add to your `Podfile`:
 
-Both files are located at `EDTS_DS/Views/Components/General/EDTSStepPageNav`.
+```ruby
+pod 'EDTS_DS/StepPageNav'
+```
 
-1. Add `EDTSStepPageNav.swift` and `EDTSStepPageNav.xib` to your project.
-2. In your storyboard, add a `UIView` (recommended height: `16pt`) and set its custom class to `EDTSStepPageNav`.
-3. Connect it to an `IBOutlet` in your view controller.
-4. Configure it as shown in [Usage](#usage).
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

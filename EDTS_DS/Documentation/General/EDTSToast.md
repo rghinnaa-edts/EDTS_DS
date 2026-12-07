@@ -22,6 +22,24 @@
 | ------------------- | ------- | ------- | ------- | ------- |
 | **Swipe** | ![Toast Swipe Animation](https://res.cloudinary.com/dacnnk5j4/image/upload/w_800,c_scale,q_auto,f_auto/v1772523777/swipe-right_ap3k6c.gif) | ![Toast Swipe Animation](https://res.cloudinary.com/dacnnk5j4/image/upload/w_800,c_scale,q_auto,f_auto/v1772523777/swipe-up_anychh.gif) | ![Toast Swipe Animation](https://res.cloudinary.com/dacnnk5j4/image/upload/w_800,c_scale,q_auto,f_auto/v1772523777/swipe-down_oaf87i.gif) | ![Toast Swipe Animation](https://res.cloudinary.com/dacnnk5j4/image/upload/w_800,c_scale,q_auto,f_auto/v1772523777/swipe-right_ap3k6c.gif) |
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Toast'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout

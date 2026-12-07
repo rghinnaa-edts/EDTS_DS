@@ -14,15 +14,17 @@ The `EDTSSkeleton` component is a shimmering placeholder view built for UIKit.
 
 ## Installation
 
-Add to your project:
-- `EDTSSkeleton.swift`
+Add to your `Podfile`:
 
-There is no companion XIB — `EDTSSkeleton` is a plain `UIView` subclass.
+```ruby
+pod 'EDTS_DS/Skeleton'
+```
 
-1. Add a `UIView` above the content it should placeholder, sized/positioned to match the final content's layout.
-2. Set its custom class to `EDTSSkeleton` in Interface Builder (or instantiate it programmatically).
-3. Optionally configure `cornerRadius` to match the shape being mimicked (e.g. rounded for text lines/avatars, `0` for squared blocks).
-4. Hide or remove the skeleton view once the real content has loaded.
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

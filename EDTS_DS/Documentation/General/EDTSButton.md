@@ -13,6 +13,24 @@
 | **Gradient Background** |![Button With Gradient Background](https://res.cloudinary.com/dacnnk5j4/image/upload/w_300,c_scale,q_auto,f_auto/v1781077883/button_gradient_ep3tgs.gif)| | | |
 | **Text Button** |![Text Button](https://res.cloudinary.com/dacnnk5j4/image/upload/w_300,c_scale,q_auto,f_auto/v1781077879/button_text_ix8nnr.gif)| | | |
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Button'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout

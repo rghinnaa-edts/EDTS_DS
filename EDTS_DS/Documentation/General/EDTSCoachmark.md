@@ -18,6 +18,11 @@
 
 ![Coachmark Preview](https://res.cloudinary.com/dr6cm6n5f/image/upload/c_scale,w_200/q_auto/f_auto/v1775039040/Coachmark_ko1uju.gif)
 
+## Methods
+- `configureSteps(steps: [CoachmarkStepConfig])`
+- `show(animated: Bool = true, completion: (() -> Void)? = nil)`
+- `dismiss(animated: Bool = true, completion: (() -> Void)? = nil)`
+
 ---
 
 ## Installation

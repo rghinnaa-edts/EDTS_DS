@@ -17,6 +17,22 @@
 
 ---
 
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Checkbox'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### Swift (Programmatic)
