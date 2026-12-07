@@ -29,9 +29,17 @@ The `EDTSDialog` component is a modal dialog/alert view built for UIKit. It supp
 
 ## Installation
 
-Add to your project:
-- `EDTSDialog.swift`
-- `EDTSDialog.xib`
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Dialog'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

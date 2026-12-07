@@ -36,9 +36,17 @@ The `EDTSAlertbox` component is a flexible, context-aware notification banner bu
 
 ## Installation
 
-Add to your project:
-- `EDTSAlertbox.swift`
-- `EDTSAlertbox.xib`
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Alertbox'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

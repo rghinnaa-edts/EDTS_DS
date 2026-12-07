@@ -15,6 +15,24 @@
 
 ![Progress Tracker Anatomy](https://res.cloudinary.com/dacnnk5j4/image/upload/w_1000,c_scale,q_auto,f_auto/v1784182909/Docs_n1dare.png)
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/ProgressTracker'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout

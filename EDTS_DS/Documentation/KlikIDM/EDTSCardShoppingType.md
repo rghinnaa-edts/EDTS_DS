@@ -23,9 +23,17 @@ The `EDTSCardShoppingType` component is a two-sided, card-style selector built f
 
 ## Installation
 
-Add to your project:
-- `EDTSCardShoppingType.swift`
-- `EDTSCardShoppingType.xib`
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Klik/ShoppingType'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

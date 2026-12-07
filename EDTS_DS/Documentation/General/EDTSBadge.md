@@ -27,13 +27,25 @@ The `EDTSBadge` component is a customable Stepper component for incrementing and
 | `isSkeleton`              | Hide/Show skeleton of badge                                | Boolean                     | `false`      |
 
 
+---
+
 ## Installation
 
-To use the `EDTSBadge` component, please follow this step.
+Add to your `Podfile`:
 
-For now, It's available only when you add the Badge class file of swift and XIB into your project. It placed at `EDTS_DS/Views/Components/General/Badge` and Add file Badge.swift. and then add Badge.XIB into your project
+```ruby
+pod 'EDTS_DS/Badge'
+```
 
-### Usage
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
+## Usage
 
 1. if you're using view to storyboard, implement the class to `EDTSBadge`
 2. add the IBOutlet that extend class Badge

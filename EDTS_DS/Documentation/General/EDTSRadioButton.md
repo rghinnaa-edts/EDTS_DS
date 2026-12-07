@@ -18,6 +18,22 @@
 
 ---
 
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/RadioButton'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### RadioButton

@@ -27,7 +27,17 @@ The `EDTSRibbon` component is a lightweight, `IBDesignable` UIKit view that rend
 
 ## Installation
 
-Add `EDTSRibbon.swift` to your project.
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/Ribbon'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
 
 ---
 

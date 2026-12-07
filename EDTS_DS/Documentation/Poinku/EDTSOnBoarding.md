@@ -22,23 +22,17 @@ The `EDTSOnBoarding` component is a self-contained, auto-scrolling onboarding ca
 
 ## Installation
 
-Add the following files to your project. They live at `EDTS_DS/Views/Components/Poinku/OnBoarding/OnBoardingV1`:
+Add to your `Podfile`:
 
-- `EDTSOnBoarding.swift` — the onboarding container view
-- `EDTSOnBoarding.xib` — its layout (collection view, page control, title/description labels, gradient container)
-- `EDTSOnBoardingCell.swift` — the individual slide cell
-- `EDTSOnBoardingCell.xib` — its layout (`ivSlide` image view)
-- `EDTSOnBoardingSlide.swift` — the slide data model
-- `EDTSPageControl` — the page indicator component used by `EDTSOnBoarding`
-- Your onboarding image assets (e.g. `onboarding`, `onboarding2`, `onboarding3`)
+```ruby
+pod 'EDTS_DS/Poinku/OnBoarding/OnBoardingV1'
+```
 
-Then:
+Then import it wherever you use the component:
 
-1. Add a `UIView` to your View Controller's storyboard and set its class to `EDTSOnBoarding`.
-2. Connect it to an `IBOutlet` in your View Controller.
-3. Assign `slides` (see [Usage](#usage) below).
-4. Call `viewWillAppear()` / `viewWillDisappear()` from the corresponding View Controller lifecycle methods (see [Lifecycle](#lifecycle)).
-5. For a seamless look, lay the view out edge-to-edge behind the system bars.
+```swift
+import EDTS_DS
+```
 
 ---
 

@@ -11,6 +11,24 @@
 | **Intermittent — Fixed** | ![Intermittent — Fixed](https://res.cloudinary.com/dacnnk5j4/image/upload/w_300,c_scale,q_auto,f_auto/v1786505152/intermittent_fixed_wcmjed.gif) |
 | **Intermittent — Double Arc** | ![Intermittent — Double Arc](https://res.cloudinary.com/dacnnk5j4/image/upload/w_300,c_scale,q_auto,f_auto/v1786505152/intermittent_double_arc_hap1mq.gif) |
 
+---
+
+## Installation
+
+Add to your `Podfile`:
+
+```ruby
+pod 'EDTS_DS/CircularLoading'
+```
+
+Then import it wherever you use the component:
+
+```swift
+import EDTS_DS
+```
+
+---
+
 ## Basic Usage
 
 ### 1. Add to Layout
